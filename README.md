@@ -1,5 +1,7 @@
 # Pairwise Test Designer
 
+**[Try it in your browser →](https://shahriariqbal.com/pairwise-test-designer/)** — no installation or account required.
+
 Build constrained pairwise test suites, then check their coverage against **feasible** interactions—not an unconstrained cross-product.
 
 ![Generated train-ticket suite with coverage diagnostics](assets/desktop.png)
